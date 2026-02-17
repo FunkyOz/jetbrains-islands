@@ -1,0 +1,31 @@
+{
+  "$schema": "https://zed.dev/schema/icon_themes/v0.3.0.json",
+  "name": "JetBrains Islands Icons",
+  "author": "Lorenzo Dessimoni",
+  "themes": [
+    {
+      "name": "JetBrains Islands Icons Dark",
+      "appearance": "dark",
+      "chevron_icons": {
+        "collapsed": "./icons/chevrons/right.svg",
+        "expanded": "./icons/chevrons/down.svg"
+      },
+      "directory_icons": {
+        "collapsed": "./icons/dark/folder.svg",
+        "expanded": "./icons/dark/folder_open.svg"
+      }
+    },
+    {
+      "name": "JetBrains Islands Icons Light",
+      "appearance": "light",
+      "chevron_icons": {
+        "collapsed": "./icons/chevrons/right.svg",
+        "expanded": "./icons/chevrons/down.svg"
+      },
+      "directory_icons": {
+        "collapsed": "./icons/light/folder.svg",
+        "expanded": "./icons/light/folder_open.svg"
+      }
+    }
+  ]
+}

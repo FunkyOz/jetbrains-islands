@@ -1,0 +1,6 @@
+id = "jetbrains-islands-icons"
+name = "JetBrains Islands Icons"
+version = "1.0.0"
+schema_version = 1
+authors = ["Lorenzo Dessimoni"]
+description = "File and folder icons inspired by JetBrains Islands theme."
